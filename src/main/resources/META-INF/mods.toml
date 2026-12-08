@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="nightsforest"
+version="0.1.0"
+displayName="99 Nights in the Forest"
+description='''
+Sobreviva 99 noites na floresta. Cinco criaturas aliadas, apenas os Cultistas sao hostis.
+'''
+
+[[dependencies.nightsforest]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nightsforest]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
